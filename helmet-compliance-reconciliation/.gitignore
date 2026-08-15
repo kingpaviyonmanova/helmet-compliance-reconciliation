@@ -1,0 +1,20 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.venv/
+venv/
+env/
+
+# Logs (keep the folder, ignore generated log content)
+logs/*.log
+logs/*.json
+!logs/.gitkeep
+
+# OS
+.DS_Store
+
+# Editors
+.vscode/
+.idea/

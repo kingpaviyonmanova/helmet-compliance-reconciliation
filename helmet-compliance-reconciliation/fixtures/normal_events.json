@@ -1,0 +1,8 @@
+[
+  {"camera_id": "CAM01", "timestamp": "2026-01-01T09:00:00Z", "rider_id": "R100", "helmet_detected": true, "confidence": 0.95},
+  {"camera_id": "CAM01", "timestamp": "2026-01-01T09:00:05Z", "rider_id": "R100", "helmet_detected": true, "confidence": 0.96},
+  {"camera_id": "CAM01", "timestamp": "2026-01-01T09:00:10Z", "rider_id": "R100", "helmet_detected": true, "confidence": 0.94},
+  {"camera_id": "CAM02", "timestamp": "2026-01-01T09:00:00Z", "rider_id": "R101", "helmet_detected": false, "confidence": 0.88},
+  {"camera_id": "CAM02", "timestamp": "2026-01-01T09:00:05Z", "rider_id": "R101", "helmet_detected": false, "confidence": 0.91},
+  {"camera_id": "CAM03", "timestamp": "2026-01-01T09:00:02Z", "rider_id": "R102", "helmet_detected": true, "confidence": 0.99}
+]

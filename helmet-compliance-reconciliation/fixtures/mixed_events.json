@@ -1,0 +1,17 @@
+[
+  {"camera_id": "CAM01", "timestamp": "2026-01-01T14:00:00Z", "rider_id": "R600", "helmet_detected": true, "confidence": 0.95},
+  {"camera_id": "CAM01", "timestamp": "2026-01-01T14:00:00Z", "rider_id": "R600", "helmet_detected": true, "confidence": 0.95},
+  {"camera_id": "CAM02", "timestamp": "2026-01-01T14:00:00Z", "rider_id": "R600", "helmet_detected": false, "confidence": 0.70},
+  {"camera_id": "CAM01", "timestamp": "2026-01-01T14:00:30Z", "rider_id": "R600", "helmet_detected": true, "confidence": 0.93},
+  {"camera_id": "CAM01", "timestamp": "2026-01-01T14:00:15Z", "rider_id": "R600", "helmet_detected": true, "confidence": 0.90},
+
+  {"camera_id": "CAM03", "timestamp": "2026-01-01T14:01:00Z", "rider_id": "R601", "helmet_detected": false, "confidence": 0.82},
+  {"camera_id": "CAM04", "timestamp": "2026-01-01T14:01:00Z", "rider_id": "R601", "helmet_detected": false, "confidence": 0.82},
+  {"camera_id": "CAM03", "timestamp": "2026-01-01T14:01:20Z", "rider_id": "R601", "helmet_detected": false, "confidence": 0.60},
+  {"camera_id": "CAM03", "timestamp": "2026-01-01T14:15:00Z", "rider_id": "R601", "helmet_detected": true, "confidence": 0.91},
+
+  {"camera_id": "CAM05", "timestamp": "2026-01-01T14:02:00Z", "rider_id": "R602", "helmet_detected": true, "confidence": 0.77},
+  {"camera_id": "CAM05", "timestamp": "2026-01-01T14:02:00+00:00", "rider_id": "R602", "helmet_detected": true, "confidence": 0.77},
+
+  {"camera_id": "CAM06", "timestamp": "2026-01-01T14:03:00Z", "rider_id": "R603", "helmet_detected": false, "confidence": 0.99}
+]

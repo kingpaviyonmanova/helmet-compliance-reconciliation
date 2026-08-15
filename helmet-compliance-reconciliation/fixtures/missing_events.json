@@ -1,0 +1,7 @@
+[
+  {"camera_id": "CAM01", "timestamp": "2026-01-01T13:00:00Z", "rider_id": "R500", "helmet_detected": true, "confidence": 0.92},
+  {"camera_id": "CAM01", "timestamp": "2026-01-01T13:05:00Z", "rider_id": "R500", "helmet_detected": true, "confidence": 0.90},
+  {"camera_id": "CAM01", "timestamp": "2026-01-01T13:20:00Z", "rider_id": "R500", "helmet_detected": false, "confidence": 0.88},
+
+  {"camera_id": "CAM05", "timestamp": "2026-01-01T13:02:00Z", "rider_id": "R501", "helmet_detected": true, "confidence": 0.85}
+]
